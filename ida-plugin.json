@@ -14,11 +14,15 @@
       "vulnerability-research-and-exploit-development"
     ],
     "urls": {
-      "repository": "https://github.com/patois/xray"
+      "repository": "https://github.com/HexRays-plugin-contributions/xray"
     },
     "authors": [{
       "name": "Dennis Elser",
       "email": "dennis@backtrace.de"
+    }],
+    "maintainers": [{
+      "name": "Willi Ballenthin",
+      "email": "wballenthin@hex-rays.com"
     }],
     "keywords": [
       "decompiler-filtering",
